@@ -79,3 +79,6 @@ smaato.com, 1100055750, RESELLER, 07bcf65f187117b4
 smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
 monetrix.ai, 10761, RESELLER
 playdigo.com, 1965, RESELLER
+
+# Google AdMob — publisher authorisation
+google.com, pub-2916679989954369, DIRECT, f08c47fec0942fa0
